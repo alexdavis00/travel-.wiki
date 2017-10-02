@@ -1,1 +1,0 @@
-<div id="button"><a href="culture.html">Learn More</a></div> 
