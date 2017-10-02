@@ -1,7 +1,7 @@
 <DOCTYPE html>
   <html>
 	<head>
-  	<title> Travel Happy </title>
+
 	</head>
 	<body>
   	<nav>
